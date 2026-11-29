@@ -174,7 +174,9 @@ A group is found through the endpoints that name it, so it can live in any assem
   the endpoint, its group, a convention, an outer `MapGroup`, or the app's
   `AuthorizationOptions.FallbackPolicy`. `AllowAnonymous()` turns them off again.
 - `429` whenever the endpoint ends up with a rate limiting policy, or the app has a global
-  limiter (`RateLimiterOptions.GlobalLimiter`), and no `DisableRateLimiting()`.
+  limiter (`RateLimiterOptions.GlobalLimiter`), and no `DisableRateLimiting()`. The documented
+  body is only what the limiter writes when you make it: with Hlibz.Results,
+  `limiter.UseErrorResponses()` sends that `ErrorResponse` (`rate_limited`, with `Retry-After`).
 - `413` on `AcceptsUpload`.
 
 The errors and gate responses are decided in a `Finally` convention, on the endpoint's final metadata, so
