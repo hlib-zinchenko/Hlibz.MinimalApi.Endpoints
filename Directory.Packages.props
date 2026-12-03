@@ -27,7 +27,7 @@
         <!-- Samples only: the OpenAPI document showing what the endpoints document. -->
         <PackageVersion Include="Microsoft.AspNetCore.OpenApi" Version="11.0.0" />
         <!-- Samples only (Library.Api): a ReDoc page rendering that document, at /api-docs. -->
-        <PackageVersion Include="Hlibz.Redoc.AspNetCore" Version="2.5.0" />
+        <PackageVersion Include="Hlibz.Redoc.AspNetCore" Version="2.6.0" />
         <!-- Samples only (TypedErrors.Api): Hlibz.Results' responses and typed errors. -->
         <PackageVersion Include="Hlibz.Results.AspNetCore" Version="3.0.0" />
     </ItemGroup>
