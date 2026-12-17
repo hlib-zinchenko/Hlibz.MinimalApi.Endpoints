@@ -59,7 +59,7 @@ Two NuGet packages released together from one tag:
   failure, since a filter factory can't add metadata. Failure via
   `FluentValidationEndpointOptions.OnFailure`.
 
-Born from Lighthouse's `Common.API/Endpoints`; its admin-audience rules are conventions here
+Born from a real project's endpoint code; its admin-audience rules are conventions here
 (see the README and `samples/Library.Api/Program.cs`).
 
 - `samples/Library.Api`: net11.0 only, never packed, references the library projects. Keep its
