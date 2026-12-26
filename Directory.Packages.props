@@ -17,17 +17,17 @@
             ignores it).
         -->
         <PackageVersion Include="Microsoft.CodeAnalysis.CSharp" Version="4.8.0" />
-        <PackageVersion Include="Microsoft.NET.Test.Sdk" Version="18.12.0" />
-        <PackageVersion Include="SonarAnalyzer.CSharp" Version="10.37.0.15768" />
+        <PackageVersion Include="Microsoft.NET.Test.Sdk" Version="18.13.0" />
+        <PackageVersion Include="SonarAnalyzer.CSharp" Version="10.38.0.16364" />
         <PackageVersion Include="StyleCop.Analyzers" Version="1.3.180" />
-        <PackageVersion Include="xunit.runner.visualstudio" Version="4.0.1" />
-        <PackageVersion Include="xunit.v3" Version="4.0.3" />
+        <PackageVersion Include="xunit.runner.visualstudio" Version="4.0.2" />
+        <PackageVersion Include="xunit.v3" Version="4.0.4" />
         <!-- Test-only: an in-memory server. -->
-        <PackageVersion Include="Microsoft.AspNetCore.TestHost" Version="11.0.0" />
+        <PackageVersion Include="Microsoft.AspNetCore.TestHost" Version="11.0.1" />
         <!-- Samples only: the OpenAPI document showing what the endpoints document. -->
-        <PackageVersion Include="Microsoft.AspNetCore.OpenApi" Version="11.0.0" />
+        <PackageVersion Include="Microsoft.AspNetCore.OpenApi" Version="11.0.1" />
         <!-- Samples only (Library.Api): a ReDoc page rendering that document, at /api-docs. -->
-        <PackageVersion Include="Hlibz.Redoc.AspNetCore" Version="2.5.0" />
+        <PackageVersion Include="Hlibz.Redoc.AspNetCore" Version="2.6.0" />
         <!-- Samples only (TypedErrors.Api): Hlibz.Results' responses and typed errors. -->
         <PackageVersion Include="Hlibz.Results.AspNetCore" Version="3.0.0" />
     </ItemGroup>
