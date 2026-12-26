@@ -55,6 +55,9 @@ returning `Result<T, TError>` documents the errors it declares.
 
 Targets .NET 11. .NET 10 apps stay on 1.x.
 
+The package carries an agent skill, a short guide for coding agents:
+[how to install it](https://github.com/hlib-zinchenko/Hlibz.MinimalApi.Endpoints#agent-skills).
+
 ## A family of packages
 
 One of five packages I build to set up new .NET APIs the way I want them: Hlibz.Results,
